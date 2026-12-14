@@ -13,8 +13,8 @@ install_plugin() {
   claude plugin install temu-skills@yubudong-skills
   echo
   echo "已按插件方式安装。重启 Claude Code 后生效；更新时先 git pull，再执行:"
-  echo "  /plugin marketplace update yubudong-skills"
-  echo "  /plugin update temu-skills"
+  echo "  claude plugin marketplace update yubudong-skills"
+  echo "  claude plugin update temu-skills@yubudong-skills"
 }
 
 link_skills() {

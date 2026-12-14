@@ -12,7 +12,6 @@
       "name": "temu-skills",
       "source": "./",
       "description": "Temu 服装设计、商品生图与通用 Codex 生图技能包（含 temu-design、temu-imagegen、codex-imagegen）",
-      "version": "1.0.0",
       "license": "MIT"
     }
   ]

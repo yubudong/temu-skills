@@ -54,11 +54,17 @@ cd temu-skills
 
 `install.sh` 默认执行上面两条插件命令。
 
-更新：
+更新（清单不固定版本号，按 commit 跟踪；每次 push 后执行）：
 
 ```text
 /plugin marketplace update yubudong-skills
-/plugin update temu-skills
+/reload-plugins
+```
+
+也可以在 shell 中直接更新：
+
+```bash
+claude plugin update temu-skills@yubudong-skills
 ```
 
 三个技能会以 `temu-skills:temu-design`、`temu-skills:temu-imagegen`、`temu-skills:codex-imagegen` 的形式加载，各自保留独立描述与触发条件。

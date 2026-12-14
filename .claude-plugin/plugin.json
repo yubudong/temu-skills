@@ -1,7 +1,6 @@
 {
   "$schema": "https://anthropic.com/claude-code/plugin.schema.json",
   "name": "temu-skills",
-  "version": "1.0.0",
   "description": "Temu 服装设计、商品生图与通用 Codex 生图技能包",
   "author": {
     "name": "yubudong",

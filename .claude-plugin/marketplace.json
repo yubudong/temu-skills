@@ -1,0 +1,19 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "yubudong-skills",
+  "owner": {
+    "name": "yubudong"
+  },
+  "metadata": {
+    "description": "yubudong 的个人技能包集合"
+  },
+  "plugins": [
+    {
+      "name": "temu-skills",
+      "source": "./",
+      "description": "Temu 服装设计、商品生图与通用 Codex 生图技能包（含 temu-design、temu-imagegen、codex-imagegen）",
+      "version": "1.0.0",
+      "license": "MIT"
+    }
+  ]
+}
